@@ -1,0 +1,15 @@
+{
+  "name": "silverile",
+  "description": "Silverile plugins for Claude Code -- story-aware development workflows powered by the Silverile MCP server.",
+  "owner": {
+    "name": "Silverile",
+    "url": "https://www.silverile.com"
+  },
+  "plugins": [
+    {
+      "name": "silverile",
+      "source": "./plugins/silverile",
+      "description": "Connect Claude Code to Silverile -- story-aware implementation, defects, sprints, and test cases through the Silverile MCP server."
+    }
+  ]
+}
