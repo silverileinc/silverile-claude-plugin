@@ -8,7 +8,7 @@
     "url": "https://www.silverile.com"
   },
   "homepage": "https://www.silverile.com",
-  "repository": "https://github.com/silverileinc/silver-claude-plugin.git",
+  "repository": "https://gitlab.com/silverile/silver-claude-plugin.git",
   "license": "UNLICENSED",
   "keywords": [
     "silverile",

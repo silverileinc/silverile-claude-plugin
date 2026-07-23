@@ -33,6 +33,17 @@ That doc is the single source of truth for this workflow (kept up to date
 server-side); do not improvise a different sequence or assume you already
 know the steps.
 
+## Verifying (Testing) a Story or Defect
+
+This is the QA counterpart to starting development. When the user asks to
+test, verify, QA, or validate a Silverile story or defect's implementation
+against its acceptance criteria -- **call `get_documentation` with topic
+`"start-testing"` first** and follow the instructions it returns. That doc is
+the single source of truth for this workflow (kept up to date server-side);
+do not improvise a different sequence or assume you already know the steps.
+This requires codebase access -- if none is available in the current
+session, say so rather than attempting it from Silverile data alone.
+
 ## Core Workflow (general Silverile context)
 
 1. Start from live Silverile context.
