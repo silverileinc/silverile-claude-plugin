@@ -26,6 +26,7 @@ Claude Code (CLI / desktop)
 .mcp.json                      Bundled Silverile MCP server config
 skills/silverile/SKILL.md      Silverile workflow instructions for Claude Code
 commands/silverile-start.md    /silverile-start slash command
+commands/silverile-test.md     /silverile-test slash command
 ```
 
 ## What This Plugin Does
@@ -38,6 +39,10 @@ commands/silverile-start.md    /silverile-start slash command
   `get_documentation` tool -- the workflow instructions themselves live
   server-side (single source of truth), this plugin just makes them easy to
   invoke.
+- Adds a `/silverile-test [story or defect number]` shortcut that triggers
+  the "start testing" (QA verification) workflow the same way -- requires
+  codebase access, since it checks the implementation against the item, not
+  just Silverile data.
 - Keeps Silverile write actions preview-first and human-approved.
 
 ## Starter Prompts
@@ -45,6 +50,7 @@ commands/silverile-start.md    /silverile-start slash command
 - `Hi Monty.`
 - `Monty, show my Silverile work.`
 - `/silverile-start 42`
+- `/silverile-test 42`
 
 ## What This Plugin Does Not Do
 

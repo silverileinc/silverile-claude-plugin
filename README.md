@@ -17,11 +17,14 @@ plugins/silverile/                The silverile plugin (see its own README)
 /plugin install silverile
 ```
 
-## Submitting to the Anthropic community marketplace
+## Submitting to the Anthropic community marketplace (optional, not currently pursued)
 
-For the submission form (`platform.claude.com/plugins/submit`):
+Requires org-level plugin submission access this account doesn't currently
+have (Claude Team/Enterprise). Self-hosted install above is the path in use
+today. If submission access becomes available later, for the form
+(`platform.claude.com/plugins/submit`):
 
-- **Link to plugin**: this repo's GitHub URL
+- **Link to plugin**: this repo's URL
 - **Path within repository**: `plugins/silverile`
 - **Plugin name**: `silverile`
 - **Plugin description**: see `plugins/silverile/.claude-plugin/plugin.json`
@@ -29,6 +32,9 @@ For the submission form (`platform.claude.com/plugins/submit`):
   - "Start development on story 42" -> the agent pulls the story via
     `get_story_for_development`, implements the change, and reports back with
     a Silverile remark before proposing any status move.
+  - "Test story 42" -> the agent verifies the implementation against the
+    story's acceptance criteria via `validate_story`, files defects for
+    failures, and records results before proposing any status move.
   - "Hi Monty" -> the agent fetches and shows the user's current assigned
     Silverile work.
 
