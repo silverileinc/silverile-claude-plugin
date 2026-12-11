@@ -2,7 +2,10 @@
   "mcpServers": {
     "silverile": {
       "type": "http",
-      "url": "https://mcp.silverile.com/mcp"
+      "url": "https://mcp.silverile.com/mcp",
+      "oauth": {
+        "clientId": "silverile-mcp"
+      }
     }
   }
 }
