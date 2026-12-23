@@ -1,92 +1,83 @@
-# Silverile Marketplace (Claude Code)
+# Silverile for Claude
 
-This repo is both a self-hosted Claude Code plugin marketplace and the source
-for the `silverile` plugin itself.
+Bring your team's project context into Claude with Monty, the Silverile assistant. Find assigned work, plan your next steps, build from agreed requirements, and share progress with your team from the same conversation.
 
-## Layout
+## What is Silverile?
+
+[Silverile](https://www.silverile.com) connects project planning with the tools where teams work. It brings together stories, acceptance criteria, sprints, defects, test cases, and delivery metrics so developers, QA, and project managers can work from shared information.
+
+PentaPetal, Silverile's visual project map, organizes features, expected behaviors, and decisions before development. Monty helps you work with that information in plain language.
+
+## How this plugin helps
+
+- **Find your next task.** See assigned stories and defects with their requirements, acceptance criteria, and test cases.
+- **Build from agreed requirements.** In Claude Code, work on a story or fix a defect using your project's codebase, then share implementation notes with your team.
+- **Check the results.** Review changes against acceptance criteria, use the tests available in your project, and record results or report defects.
+- **Prepare a sprint briefing.** Summarize progress, stalled work, open defects, and sprint health.
+- **Move plans forward.** Review PentaPetal decisions and features ready to build, and write project documentation from the planning brief.
+
+Story, defect, and project-plan changes are previewed before saving. Requested actions such as capturing an idea or generating test cases may save immediately.
+
+## What you need
+
+- A current Claude client with plugin support: Claude on the web, Claude Desktop, Cowork, or Claude Code.
+- A Silverile account with access to a project.
+- For development and QA, access to the relevant codebase and its test tools. Chat can help with planning and reporting; code implementation and test execution need a suitable coding environment.
+
+Your organization may control which plugin sources you can add.
+
+## Install from GitHub
+
+Use the [Silverile plugin repository](https://github.com/silverileinc/silverile-claude-plugin). This installation uses Silverile's own repository marketplace.
+
+### Claude web, Desktop, and Cowork
+
+1. Open **Customize**, then **Plugins**.
+2. Select **Add**, then **Add marketplace**.
+3. Choose to add from a repository and enter:
+
+   ```text
+   https://github.com/silverileinc/silverile-claude-plugin
+   ```
+
+4. Find **Silverile** in the added marketplace, install it, and make sure it is enabled.
+
+### Claude Code
+
+In a Claude Code session, run:
 
 ```text
-.claude-plugin/marketplace.json   Marketplace definition (this repo)
-plugins/silverile/                The silverile plugin (see its own README)
+/plugin marketplace add silverileinc/silverile-claude-plugin
+/plugin install silverile@silverile
 ```
 
-## Try it locally (self-hosted, before/without community-marketplace approval)
+Follow the installation prompts. Start a new session if prompted, then open `/plugin` and check that Silverile is installed and enabled.
 
-```text
-/plugin marketplace add <this-repo-url-or-local-path>
-/plugin install silverile
-```
+## Connect your Silverile account
 
-## Submitting to the Anthropic community marketplace (optional, not currently pursued)
+1. Open the installed plugin and follow the bundled Silverile connector's **Connect** or sign-in prompt. In Claude Code, open `/mcp`, select the Silverile server supplied by the plugin, and choose its authentication action.
+2. Complete sign-in on the Silverile page in your browser, then return to Claude and wait for the connection to complete. If your browser signs you in automatically, verify that it is the account you intend to use.
+3. Start a new conversation and ask:
 
-Requires org-level plugin submission access this account doesn't currently
-have (Claude Team/Enterprise). Self-hosted install above is the path in use
-today. If submission access becomes available later, for the form
-(`platform.claude.com/plugins/submit`):
+   > Validate my Silverile connection and tell me which user and project are active.
 
-- **Link to plugin**: this repo's URL
-- **Path within repository**: `plugins/silverile`
-- **Plugin name**: `silverile`
-- **Plugin description**: see `plugins/silverile/.claude-plugin/plugin.json`
-- **Example use cases**:
-  - "Start development on story 42" -> the agent pulls the story via
-    `get_story_for_development`, implements the change, and reports back with
-    a Silverile remark before proposing any status move.
-    When the company uses Silverile Specification and the story is linked to a
-    Feature, the agent builds from the Feature's confirmed behaviors and then
-    reports what it built (summary and file names, never code) with
-    `report_implementation`.
-  - "Test story 42" -> the agent verifies the implementation against the
-    story's acceptance criteria via `validate_story`, files defects for
-    failures, and records results before proposing any status move.
-  - "What needs me?" -> the agent reads the project's PentaPetal map, open
-    decisions and suggestions, and pulls a feature a person made ready for a
-    dev tool (`get_ready_for_dev`), then builds and reports back. Silverile
-    does not push into a running session: the agent asks.
-  - "Hi Monty" -> the agent fetches and shows the user's current assigned
-    Silverile work.
+Confirm both before changing work. If no project is selected, ask Monty to list your available projects and choose one. Available features follow your account's project permissions and workspace settings.
 
-Validate locally before submitting:
+To reconnect or switch accounts, use the Silverile connector's disconnect or sign-out action, then connect again. In Claude Code, use the Silverile entry under `/mcp`. Confirm the user and project after reconnecting.
 
-```bash
-claude plugin validate plugins/silverile
-claude plugin validate .
-```
+If you previously configured Silverile as a standalone connector or MCP server, verify the plugin's connection first. Then disable the old standalone entry and start a new conversation to avoid duplicate tools.
 
-See `plugins/silverile/README.md` for what the plugin actually does.
+## Things you can ask
 
-## Keep client plugins in sync
+| Goal | Example prompt |
+| --- | --- |
+| Choose your next task | "Hi Monty, show my assigned stories and defects." |
+| Implement a story | "Start work on story #42 using its acceptance criteria." |
+| Verify an implementation | "Verify story #42 against its acceptance criteria and test cases." |
+| Prepare a sprint briefing | "Summarize the current sprint, stalled stories, and open defects." |
+| Review the project plan | "Show what needs my attention on the PentaPetal map." |
+| Write project documentation | "Write a how-to-run guide from this project's PentaPetal brief." |
 
-This checkout is the canonical source for shared Silverile behavior. Edit
-the skills under `plugins/silverile/skills/` and the three workflow commands
-here, then update the sibling plugin checkouts:
+## Support
 
-```bash
-python3 scripts/sync_plugins.py --write
-python3 scripts/sync_plugins.py --check
-python3 -m unittest discover -s scripts -p 'test_sync_plugins.py'
-```
-
-The sync updates Codex, Antigravity, VS Code, and IntelliJ skill copies. It
-converts Claude commands into portable skills and preserves the real server
-documentation topics, including `plan-with-claude`. Antigravity's previous
-implementation/QA skill names remain aliases. The sprint briefing originated in
-Antigravity and is now maintained here and shared with all capable clients.
-Authenticated-user identity rules are shared with Microsoft 365 as well; its
-limited toolset does not support the full sprint briefing.
-
-VS Code registers the skills through `contributes.chatSkills`; client support
-is required. IntelliJ provides a `skills/` directory to add in AI Assistant
-settings; the MCP connector does not automatically install it. Microsoft 365
-has only five allowlisted tools, so its instructions and descriptions cover
-connection, project selection, and assigned work, without promising unavailable
-development, QA, or map tools.
-
-Use `--only silver-codex-plugin` (or another target repository name) for a
-single client, or `--plugins-dir /path/to/silver-plugins` for another layout.
-The default mode is read-only: drift returns exit status 1; invalid input or
-missing required checkouts returns 2. `--check` can be used in release checks.
-Generated copies are marked; rerunning `--write` is safe. Platform-specific
-OAuth settings, IDs, release versions, and unrelated skills are preserved.
-Commit the changes in the relevant plugin repositories and rebuild their
-packages before distribution; this command does not install or publish them.
+[Support](https://www.silverile.com/support-sla) · [Privacy](https://www.silverile.com/privacy) · [Terms](https://www.silverile.com/customer-agreement)
