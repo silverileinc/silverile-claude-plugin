@@ -9,6 +9,8 @@
   },
   "homepage": "https://www.silverile.com",
   "repository": "https://github.com/silverileinc/silverile-claude-plugin",
+  "icon": "./assets/icon.png",
+  "privacyPolicyUrl": "https://www.silverile.com/privacy",
   "license": "UNLICENSED",
   "keywords": [
     "silverile",
