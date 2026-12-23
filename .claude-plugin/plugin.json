@@ -1,14 +1,14 @@
 {
   "name": "silverile",
-  "version": "0.1.0",
-  "description": "Monty for Silverile: story-aware Claude Code workflows powered by the Silverile MCP server.",
+  "version": "1.0.0",
+  "description": "Work with Silverile stories, sprints, defects, test cases, and PentaPetal project plans through Monty. Guide development and QA from agreed requirements.",
   "author": {
     "name": "Silverile",
     "email": "ops@silverile.com",
     "url": "https://www.silverile.com"
   },
   "homepage": "https://www.silverile.com",
-  "repository": "https://gitlab.com/silverile/silver-claude-plugin.git",
+  "repository": "https://github.com/silverileinc/silverile-claude-plugin",
   "license": "UNLICENSED",
   "keywords": [
     "silverile",
