@@ -1,6 +1,6 @@
 {
   "name": "silverile",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Plan, build, and test software from requirements your team has agreed on. Silverile connects Claude to your team's stories, sprints, defects, and test cases, and to PentaPetal, its visual project map. Recommended way to use Silverile in Claude.",
   "author": {
     "name": "Silverile",

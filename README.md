@@ -68,6 +68,14 @@ If you previously configured Silverile as a standalone connector or MCP server, 
 | Review the project plan | "Show what needs my attention on the PentaPetal map." |
 | Write project documentation | "Write a how-to-run guide from this project's PentaPetal brief." |
 
+## When another AI model is used
+
+Claude writes the replies you read in this plugin. Monty is the name for Claude working with your Silverile data, not a separate model. Some Silverile features also send project information to another AI model, which writes the result:
+
+- **Test case generation**, when you ask Silverile to generate test cases: the story, its existing test cases, and related project context go to **OpenAI**, which writes the new test cases.
+- **Project AI brief**, if your project has one: when a story is created, Silverile may send its details to **OpenAI** to update the brief.
+- **PentaPetal checks**, when you answer a map decision: the decision and related project details go to the AI service your company admin chose for PentaPetal in Silverile's Enterprise settings: **Anthropic**, **Google**, **OpenAI**, or a service your company added.
+
 ## Your data
 
 The plugin connects to one service, Silverile's own MCP server, using your Silverile sign-in. It reads the project information you ask about. When you ask for or approve an update, it sends that update: for example a story change, a progress note, a test result, or a summary with file names. You can also ask it to attach evidence, such as a screenshot.
