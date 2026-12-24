@@ -1,9 +1,9 @@
 ---
 name: silverile-sprint-briefing
 description: >-
-  Produce a read-only Silverile sprint review, standup, or project health
-  briefing using sprint progress, health metrics, stalled stories, defect
-  metrics, velocity, and commitment reliability. Use when the user asks to
+  Summarize sprint progress, risks, and team velocity from Silverile. Covers
+  sprint health, stalled stories, defect metrics, and commitment reliability,
+  and changes nothing in the project. Use when the user asks to
   summarize the current sprint, check sprint health, review velocity, or
   prepare a standup or sprint review.
 ---

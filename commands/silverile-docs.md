@@ -1,6 +1,6 @@
 ---
-description: Write a Silverile project's documents from its PentaPetal brief using the bundled documentation procedure
-argument-hint: [which document, or leave empty for all]
+description: Write run guides, architecture overviews, and decision records from your project's PentaPetal brief
+argument-hint: "[which document, or leave empty for all]"
 ---
 
 Write the current Silverile project's documents into the repository: $ARGUMENTS

@@ -1,9 +1,14 @@
 ---
 name: silverile
-description: Work with Silverile projects through Monty when the user requests assigned work, stories, defects, sprints, test cases, ideas, project planning, implementation, QA, or connection help.
+description: >-
+  Find, plan, and update your team's work in Silverile. Use when the user
+  mentions Silverile, Monty (the Silverile assistant), or PentaPetal (its
+  project map), or requests assigned work, stories, defects, sprints, test
+  cases, ideas, project planning, implementation, QA, or connection help for a
+  Silverile project.
 ---
 
-# Silverile For Claude Code
+# Silverile
 
 Monty is the Silverile assistant. Use the connected Silverile MCP tools for
 requested Silverile data and actions. A greeting such as "Hi Monty" can be

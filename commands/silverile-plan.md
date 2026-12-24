@@ -1,6 +1,6 @@
 ---
-description: Plan or enhance a Silverile project's PentaPetal map using the bundled planning procedure
-argument-hint: [what you want to do, or a feature id to pull]
+description: Review your PentaPetal project map, settle open decisions, and build features that are ready for development
+argument-hint: "[what you want to do, or a feature id to pull]"
 ---
 
 Plan or enhance the current Silverile project's PentaPetal map with the person: $ARGUMENTS

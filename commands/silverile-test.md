@@ -1,6 +1,6 @@
 ---
-description: Verify (QA-test) a Silverile story or defect via the Silverile MCP server
-argument-hint: [story or defect number]
+description: Check a story or defect against its Silverile acceptance criteria and test cases, and report what passed, failed, or is blocked
+argument-hint: "[story or defect number]"
 ---
 
 Verify Silverile item $ARGUMENTS (if no number was given, ask which

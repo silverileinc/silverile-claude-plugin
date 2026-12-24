@@ -1,12 +1,12 @@
 # Silverile for Claude
 
-Bring your team's project context into Claude with Monty, the Silverile assistant. Find assigned work, plan your next steps, build from agreed requirements, and share progress with your team from the same conversation.
+Plan, build, and test software from requirements your team has agreed on. This plugin connects Claude to your Silverile projects, so you can find your next task, work from its acceptance criteria, and share progress with your team from the same conversation.
 
 ## What is Silverile?
 
 [Silverile](https://www.silverile.com) connects project planning with the tools where teams work. It brings together stories, acceptance criteria, sprints, defects, test cases, and delivery metrics so developers, QA, and project managers can work from shared information.
 
-PentaPetal, Silverile's visual project map, organizes features, expected behaviors, and decisions before development. Monty helps you work with that information in plain language.
+PentaPetal, Silverile's visual project map, organizes features, expected behaviors, and decisions before development. Monty, the Silverile assistant, helps you work with that information in plain language.
 
 ## How this plugin helps
 
@@ -18,6 +18,19 @@ PentaPetal, Silverile's visual project map, organizes features, expected behavio
 
 Story, defect, and project-plan changes are previewed before saving. Requested actions such as capturing an idea or generating test cases may save immediately.
 
+## Skills and commands
+
+| Name | What it does |
+| --- | --- |
+| `silverile` | Finds, plans, and updates your team's work in Silverile |
+| `silverile-sprint-briefing` | Summarizes sprint progress, risks, and team velocity without changing the project |
+| `/silverile-start` | Builds a story or fixes a defect from its requirements |
+| `/silverile-test` | Checks a story or defect against its acceptance criteria and test cases |
+| `/silverile-plan` | Reviews the PentaPetal map, settles decisions, and builds ready features |
+| `/silverile-docs` | Writes project documents from the PentaPetal brief |
+
+You can also ask in your own words. Claude picks the matching skill.
+
 ## What you need
 
 - A current Claude client with plugin support: Claude on the web, Claude Desktop, Cowork, or Claude Code.
@@ -26,9 +39,13 @@ Story, defect, and project-plan changes are previewed before saving. Requested a
 
 Your organization may control which plugin sources you can add.
 
+## Install from Claude's directory
+
+On Claude web, Desktop, or Cowork, open **Customize**, then **Plugins**, search for **Silverile**, and select **Add**.
+
 ## Install from GitHub
 
-Use the [Silverile plugin repository](https://github.com/silverileinc/silverile-claude-plugin). This installation uses Silverile's own repository marketplace.
+As an alternative, use the [Silverile plugin repository](https://github.com/silverileinc/silverile-claude-plugin). This installation uses Silverile's own repository marketplace.
 
 ### Claude web, Desktop, and Cowork
 
@@ -77,6 +94,12 @@ If you previously configured Silverile as a standalone connector or MCP server, 
 | Prepare a sprint briefing | "Summarize the current sprint, stalled stories, and open defects." |
 | Review the project plan | "Show what needs my attention on the PentaPetal map." |
 | Write project documentation | "Write a how-to-run guide from this project's PentaPetal brief." |
+
+## Your data
+
+The plugin connects to one service, Silverile, at `mcp.silverile.com`, using your own Silverile sign-in. It reads the project information you ask about. When you ask for or approve an update, it sends that update: for example a story change, a progress note, a test result, or a summary with file names. You can also ask it to attach evidence, such as a screenshot.
+
+The plugin's instructions tell Claude not to send source code, passwords, or your conversation history to Silverile. See the [privacy policy](https://www.silverile.com/privacy) for how Silverile handles the data it receives.
 
 ## Support
 

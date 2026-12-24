@@ -1,6 +1,6 @@
 ---
-description: Start development on a Silverile story or defect using its requirements and the bundled development procedure
-argument-hint: [story or defect number]
+description: Build a story or fix a defect in your codebase, working from its Silverile requirements and acceptance criteria
+argument-hint: "[story or defect number]"
 ---
 
 Start development on Silverile item $ARGUMENTS (if no number was given, ask
