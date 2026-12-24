@@ -1,6 +1,6 @@
 {
   "name": "silverile",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Work with Silverile stories, sprints, defects, test cases, and PentaPetal project plans through Monty. Guide development and QA from agreed requirements.",
   "author": {
     "name": "Silverile",
