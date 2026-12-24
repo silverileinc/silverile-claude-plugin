@@ -1,6 +1,6 @@
 {
   "name": "silverile",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Plan, build, and test software from requirements your team has agreed on. Silverile connects Claude to your team's stories, sprints, defects, and test cases, and to PentaPetal, its visual project map.",
   "author": {
     "name": "Silverile",
@@ -10,7 +10,6 @@
   "homepage": "https://www.silverile.com",
   "repository": "https://github.com/silverileinc/silverile-claude-plugin",
   "icon": "./.claude-plugin/icon.png",
-  "documentationUrl": "https://github.com/silverileinc/silverile-claude-plugin#readme",
   "supportUrl": "https://www.silverile.com/support-sla",
   "privacyPolicyUrl": "https://www.silverile.com/privacy",
   "termsOfServiceUrl": "https://www.silverile.com/customer-agreement",

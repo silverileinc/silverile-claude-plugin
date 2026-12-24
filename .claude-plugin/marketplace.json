@@ -1,6 +1,6 @@
 {
   "name": "silverile",
-  "description": "Silverile's plugin for Claude: plan, build, and test software from requirements your team has agreed on.",
+  "description": "Silverile workflows for Claude: plan work, review sprints, and guide development and QA with Monty.",
   "owner": {
     "name": "Silverile",
     "url": "https://www.silverile.com"
@@ -9,7 +9,7 @@
     {
       "name": "silverile",
       "source": "./",
-      "description": "Plan, build, and test software from requirements your team has agreed on. Silverile connects Claude to your team's stories, sprints, defects, and test cases, and to PentaPetal, its visual project map."
+      "description": "Work with Silverile stories, sprints, defects, test cases, and PentaPetal project plans through Monty."
     }
   ]
 }
