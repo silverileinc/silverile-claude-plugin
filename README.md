@@ -1,3 +1,9 @@
+> **Moved.** This plugin is now **Silverile Plugin**: https://github.com/silverileinc/silverile-plugin-claude
+>
+> In Claude Code:
+> `/plugin marketplace add silverileinc/silverile-plugin-claude`
+> `/plugin install silverile-plugin@silverile-plugin`
+
 # Silverile for Claude
 
 Plan, build, and test software from requirements your team has agreed on. This plugin connects Claude to your Silverile projects, so you can find your next task, work from its acceptance criteria, and share progress with your team from the same conversation.
