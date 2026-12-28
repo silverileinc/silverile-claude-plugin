@@ -74,10 +74,18 @@ If identity cannot be verified, say so instead of guessing.
 
 ## Project selection and connection help
 
-Use the project named by the user or its ID already known in this session.
-`list_projects` can resolve an unknown project ID; clarify ambiguity. Pass
-`projectId` explicitly for the requested project. Save a default with
-`set_default_project` only when the user asks to remember that choice.
+Work in one project at a time and pass its `projectId` with each project call.
+A new session starts in the user's Current Project. Keep to your project once
+you have it, even if the Current Project is changed elsewhere. When the user asks
+to switch or change project, `switch_project` moves this session and saves that
+project as the Current Project; then pass the new ID and stop using the previous
+one. When a request names another project without asking to switch, ask "Do you
+want to change the current project to <name>?" On yes, switch; on no, stay and do
+not carry out the request for that project. When there is no Current Project, or
+it can no longer be used, `list_projects` shows the choices: with exactly one,
+switch to it and tell the user; with several, ask which one; with none, say so
+and stop. Never mix
+projects in one task.
 A greeting, connection check, or read-only report does not request settings
 changes. Follow the user's report format or a known saved preference; a concise
 text summary works when neither is specified. Save a presentation preference

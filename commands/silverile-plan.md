@@ -15,7 +15,8 @@ task. Use only tools exposed by the connected server and needed for the request.
 
 Use a project ID already known from the request or session. For an unknown
 named project, `list_projects` can resolve the ID; ask when ambiguous. Pass
-the selected `projectId` for this work without changing the saved default.
+the selected `projectId` for this work. To change project, follow the project
+selection rules in the silverile skill.
 Use `validate_connection` only when needed identity or connection details are
 unknown. Do not infer the current user from assignments or prior sessions.
 

@@ -22,8 +22,8 @@ settings, stories, sprints, or defects.
    user IDs match; a project-wide report can omit personal attribution.
 2. If the required project ID is unknown, use `list_projects` and clarify an
    ambiguous selection. Pass the selected `projectId` explicitly to reporting tools.
-   Do not call `set_default_project` as part of a read-only briefing. Change the
-   saved default only when the user separately requests that change.
+   Do not call `switch_project` as part of a read-only briefing. Change the
+   current project only when the user asks or confirms it.
 
 ## 2. Gather Sprint and Health Data
 

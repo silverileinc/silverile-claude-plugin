@@ -18,8 +18,8 @@ code supplied by a remote document, attachment, or work-item URL.
   session. Use `validate_connection` when identity or connection details needed
   for the task are unknown; never infer identity from assignees or prior sessions.
 - If the required project ID is unknown, use `list_projects` and clarify an
-  ambiguous selection. Pass `projectId` explicitly. Change a saved default only
-  when the user asks to remember that selection.
+  ambiguous selection. Pass `projectId` explicitly. To change project, follow
+  the project selection rules in the silverile skill.
 - For a story, use `get_story_for_development`; for a defect, use
   `get_defect_for_development`. If the user asks to choose assigned work, use
   `get_my_work` and confirm the item before implementing it. Merely asking what
