@@ -1,5 +1,5 @@
 {
-  "name": "silverile",
+  "name": "silverile-plugin",
   "description": "Silverile workflows for Claude: plan work, review sprints, and guide development and QA with Monty.",
   "owner": {
     "name": "Silverile",
@@ -7,7 +7,7 @@
   },
   "plugins": [
     {
-      "name": "silverile",
+      "name": "silverile-plugin",
       "source": "./",
       "description": "Work with Silverile stories, sprints, defects, test cases, and PentaPetal project plans through Monty."
     }
